@@ -1,0 +1,9 @@
+{
+  "nodeModulesDir": "auto",
+  "imports": {
+    "hono": "npm:hono@^4.12.19"
+  },
+  "tasks": {
+    "deploy": "wrangler deploy"
+  }
+}
