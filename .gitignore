@@ -1,1 +1,4 @@
+### Wrangler ###
 .wrangler/
+.env*
+!.env.example
