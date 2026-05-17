@@ -1,10 +1,15 @@
 name = "dotrun"
-main = "src/index.js"
+main = "app/index.js"
 compatibility_date = "2026-05-17"
-send_metrics=false
+minify = true
+send_metrics = false
+# workers_dev = false
 
 [assets]
-directory = "./dist"
+directory = "./public"
+
+[placement]
+mode = "smart"
 
 [[d1_databases]]
 binding = "DB"
