@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+    <head>
+        <link rel="icon" href="aperture.svg" type="image/svg+xml" />
+        <link
+            rel="search"
+            type="application/opensearchdescription+xml"
+            href="opensearch.xml"
+            title="lambda"
+        />
+        <script src="https://unpkg.com/htmx.org@4.0.0-beta3"></script>
+        <title>lambda</title>
+        <style>
+            :root {
+                background: #000;
+                color: #fff;
+            }
+        </style>
+    </head>
+    <body>
+        <form action="/search" method="get">
+            <input
+                name="q"
+                autofocus
+                hx-get="/hx/suggestions"
+                hx-trigger="input changed"
+                hx-target="#suggestions"
+            />
+            <button type="submit">Go</button>
+        </form>
+        <div id="suggestions"></div>
+    </body>
+</html>

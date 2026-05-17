@@ -4,7 +4,9 @@ export async function suggest(c) {
 
   // const url = "https://duckduckgo.com/ac/?q=" + q + "&type=list"
   // const curl = "https://kagi.com/api/autosuggest?q=" + q;
-  const url = `https://google.com/complete/search?client=firefox&q=${encodeURIComponent(q)}`;
+  const url = `https://google.com/complete/search?client=firefox&q=${
+    encodeURIComponent(q)
+  }`;
   const res = await fetch(url);
   const data = await res.json();
 
