@@ -4,11 +4,10 @@ const SEARCH_HTML = `<!DOCTYPE html>
   <button type="submit">Go</button>
 </form></body></html>`;
 
-export async function handleSearch(request) {
-  const url = new URL(request.url);
-  const query = (url.searchParams.get("q") ?? "").trim();
+export async function search(c) {
+  const query = (c.req.query("q") ?? "").trim();
 
-  if (!query) return new Response(SEARCH_HTML, { headers: { "Content-Type": "text/html" } });
+  if (!query) return c.html(SEARCH_HTML);
 
   const bang = query.match(/[@!](\S+)/i)?.[1];
   const cleanQuery = bang ? query.replace(/[@!]\S+/i, "").trim() : query;
@@ -31,10 +30,10 @@ export async function handleSearch(request) {
     const record = items?.[0];
     if (!record) throw new Error();
 
-    if (slash) return Response.redirect(`${record.url.replace(/\/$/, "")}/${slash[2]}`, 303);
-    if (bang) return Response.redirect(record.search_url.replace("{{{s}}}", encodeURIComponent(cleanQuery)), 303);
-    return Response.redirect(record.url, 303);
+    if (slash) return c.redirect(`${record.url.replace(/\/$/, "")}/${slash[2]}`, 303);
+    if (bang) return c.redirect(record.search_url.replace("{s}", encodeURIComponent(cleanQuery)), 303);
+    return c.redirect(record.url, 303);
   } catch {
-    return Response.redirect(`https://google.com/search?q=${encodeURIComponent(query)}`, 303);
+    return c.redirect(`https://google.com/search?q=${encodeURIComponent(query)}`, 303);
   }
 }

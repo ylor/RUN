@@ -1,4 +1,4 @@
-### Wrangler ###
-.wrangler/
-.env*
 !.env.example
+.env*
+.wrangler/
+node_modules/
