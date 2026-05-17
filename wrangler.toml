@@ -1,0 +1,13 @@
+name = "dotrun"
+main = "src/index.js"
+compatibility_date = "2026-05-17"
+send_metrics=false
+
+[assets]
+directory = "./dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sites"
+database_id = "189bdd0a-5607-4203-af0e-bd5ae273fe33"
+remote = true
