@@ -1,7 +1,7 @@
 {
   "nodeModulesDir": "auto",
   "imports": {
-    "hono": "npm:hono@^4.12.19",
+    "hono": "npm:hono@^4.12.22",
     "htmx.org": "npm:htmx.org@^4.0.0-beta3"
   },
   "tasks": {}

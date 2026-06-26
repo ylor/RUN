@@ -1,12 +1,12 @@
 {
   "version": "5",
   "specifiers": {
-    "npm:hono@^4.12.19": "4.12.19",
+    "npm:hono@^4.12.22": "4.12.27",
     "npm:htmx.org@^4.0.0-beta3": "4.0.0-beta3"
   },
   "npm": {
-    "hono@4.12.19": {
-      "integrity": "sha512-xa3eYXYXx68XTT4hZ7dRzsXBhaq85ToSrlUJNoR0gwz/1Ap/CNwX47wfvV7pc/xWhjKVVkLT7zBJy8chhNguqQ=="
+    "hono@4.12.27": {
+      "integrity": "sha512-1yrb/+w6HWQJrUCLkJ2IF5jNIPvvFkblV5RNOYl6bV+OA6p9GLcMpHFFGTosSvHvcAUibuUukRqhlYI4z32C7Q=="
     },
     "htmx.org@4.0.0-beta3": {
       "integrity": "sha512-FCs8/Umq4hy2TTdrzdOn7uQDCn6JaM+0AE4lyYuk4djBzA3Ug2y67LxaifpQElKAcvX7MgUsYv9zkX4UqIRhcw==",
@@ -15,7 +15,7 @@
   },
   "workspace": {
     "dependencies": [
-      "npm:hono@^4.12.19",
+      "npm:hono@^4.12.22",
       "npm:htmx.org@^4.0.0-beta3"
     ]
   }
